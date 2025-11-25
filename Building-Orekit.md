@@ -1,4 +1,4 @@
-# Building 
+# Java Build
 Java Development Kit and Apache Maven are needed to use Orekit. Begin by installing the .exe version of JDK and the .zip
 of Apache Maven. Once both installations are complete, make sure to extract Apache Maven and both it and JDK in Program 
 Files, see figure 2.1.
