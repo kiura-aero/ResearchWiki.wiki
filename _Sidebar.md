@@ -2,4 +2,4 @@
   * [Orekit](https://github.com/kiura-aero/github-wiki-sidebar/wiki/Orekit)
   * [Building Orekit](https://github.com/kiura-aero/github-wiki-sidebar/wiki/Building-Orekit)
     * [Java](https://github.com/kiura-aero/github-wiki-sidebar/wiki/Building)
-    * [Load Orekit](https://github.com/kiura-aero/github-wiki-sidebar/wiki/Load Orekit)
+    * [Load Orekit](https://github.com/kiura-aero/github-wiki-sidebar/wiki/Load-Orekit)
