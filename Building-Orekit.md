@@ -16,3 +16,11 @@ Open “Edit the System Environment Variables” through the Windows Start menu 
 In this window, make sure to add the location of the Java file with “\bin” under Path of System Variables. Then add 
 `M2_HOME` and `MAVEN_HOME` to User Variables with the location of Apache Maven in value. Add the Apache Maven location with 
 “\bin” into the Path value of User Variables.
+
+## Install Orekit
+
+With a complete Java IDE, the Orekit library can be loaded. 
+
+To begin, download the latest .jar files through the `Get the binaries` button on [this page](https://www.orekit.org/download.html).
+
+> in progress...
