@@ -1,7 +1,5 @@
 NAVIGATE
 ***
-
-
 [**HOME**](https://github.com/kiura-aero/orekit/wiki/Home)
 
 [**BUILD OREKIT**](https://github.com/kiura-aero/orekit/wiki/Building-Orekit)
