@@ -10,7 +10,7 @@ If the version number is shown, installation is complete.
 
 ## Node.js
 Download node.js to build the code, via this webpage: https://nodejs.org/
-> Note: watch the version. If error occurs, uninstall and download the version listed. 
+> Note: Watch the version. If error occurs, uninstall and download the version listed. 
 
 1. Download the `.mis` file
 2. Open command prompt and type `node -v`
