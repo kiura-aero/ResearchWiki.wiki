@@ -1,4 +1,4 @@
-# Java
+## Java
 Java Development Kit and Apache Maven are needed to use Orekit. Begin by installing the .exe version of JDK and the .zip
 of Apache Maven. Once both installations are complete, make sure to extract Apache Maven and both it and JDK in Program 
 Files, see figure 2.1.
@@ -21,6 +21,22 @@ In this window, make sure to add the location of the Java file with “\bin” u
 
 With a complete Java IDE, the Orekit library can be loaded. 
 
-To begin, download the latest .jar files through the `Get the binaries` button on [this page](https://www.orekit.org/download.html).
+To able to use the Orekit library, Hipparchus must be downloaded. Hipparchus is a mathematical library that Orekit _needs_ for propagating orbits, gravity field modeling and more. Go to the [downloads page](https://www.hipparchus.org/downloads.html) and download the `.zip` file listed. Within this files are numerous `.jar` files, all of which will be used. 
 
-> in progress...
+
+To begin Orekit, download the latest .jar file through the `Get the binaries` button on [this page](https://www.orekit.org/download.html). On the same page, download the `.zip` file containing all of Orekit's data. 
+Create a folder on your local disk contain both the Hipparchus file unzipped and the new orekit files. 
+
+<img width="600" height="260" alt="519941547-3ccbac98-bd7b-4461-9e74-2639a65a9a56 (1)" src="https://github.com/user-attachments/assets/591bfb7c-6b59-4b7e-899c-19477bebd153" />
+
+> Orekit and Hipparchus in folder. (Note: the other files found in the image are not necessary)
+
+## Build Orekit
+With whatever IDE you choose (Eclipse is used here), open a new project. Import all of the new .jar files by creating a new build path. Follow the steps below.
+
+### Import external libraries
+Right-click on the project and click on `Add External Archive`
+
+<img width="600" height="668" alt="Screenshot 2025-11-27 214911 (1)" src="https://github.com/user-attachments/assets/3c9c60fd-ce3b-4037-b300-dbf9115af585" />
+
+> Add External Archive
