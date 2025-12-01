@@ -40,3 +40,19 @@ Right-click on the project and click on `Add External Archive`
 <img width="600" height="668" alt="Screenshot 2025-11-27 214911 (1)" src="https://github.com/user-attachments/assets/3c9c60fd-ce3b-4037-b300-dbf9115af585" />
 
 > Add External Archive
+
+
+
+## Understanding Orekit Groups
+
+| Group  | Purpose | 
+|---|---|
+| `data` | Load Earth models & constants | 
+| `time` | Manage dates and time scales | 
+| `frames` | Coordinate systems (GCRF, ITRF) | 
+| `orbits` | Orbit definitions | 
+| `propagation` | Compute motion over time | 
+| `gravity/forces` | Physical forces (gravity, drag, thrust) | 
+| `events` | Eclipse, horizon crossing, etc | 
+| `Vector3D` | Math for positions/velocities | 
+| `File` | Load orekit-data folder | 
